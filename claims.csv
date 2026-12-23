@@ -1,0 +1,7 @@
+id,department,amount,receipt,status
+1,Sales,420,yes,Approved
+2,Operations,900,yes,Pending
+3,Sales,180,no,Returned
+4,Finance,260,yes,Approved
+5,Sales,5200,yes,Pending
+6,Operations,640,no,Returned
