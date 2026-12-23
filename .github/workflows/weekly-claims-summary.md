@@ -7,7 +7,7 @@ permissions:
   contents: read
   issues: read
 engine: copilot
-model-routing: false
+model: router/economy
 safe-outputs:
   add-comment:
     target: 1
